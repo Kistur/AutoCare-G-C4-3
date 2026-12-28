@@ -8,6 +8,25 @@ folder:
 | `YYYY-MM-DD-agenda.md` | before the meeting | items to discuss, prepared by the chair |
 | `YYYY-MM-DD-minutes.md` | immediately after the meeting | attendance, progress since the previous meeting, actions, open issues |
 
+## Meeting index
+
+The team met every Thursday 14:00–15:00 from 8 October to 24 December 2026.
+
+| # | Date | Chair | Main topic |
+|---|---|---|---|
+| 1 | 2026-10-08 | 202318010302 | Team formation, collaboration mechanism, subsystem allocation |
+| 2 | 2026-10-15 | 202318010316 | Specification and case study, tooling, deliverables and naming |
+| 3 | 2026-10-22 | 202318010310 | Requirements per subsystem, shared components, cross-subsystem interactions |
+| 4 | 2026-10-29 | 202318010408 | Interface contract C1–C12, shared-component ownership, conventions |
+| 5 | 2026-11-05 | 202318010302 | Task 1(a)/(b) review |
+| 6 | 2026-11-12 | 202318010316 | Task 2(a) review, naming rules R1–R8, FR-M-2/FR-M-4 ownership |
+| 7 | 2026-11-19 | 202318010310 | Whole-system integration (Task 2(B)), duplicates, database ownership |
+| 8 | 2026-11-26 | 202318010408 | Task 3 detailed design review (class and sequence diagrams) |
+| 9 | 2026-12-03 | 202318010302 | Task 4 test plans and coverage |
+| 10 | 2026-12-10 | 202318010316 | Document assembly, formatting, references, AI declaration |
+| 11 | 2026-12-17 | 202318010310 | Cross-check against the contract, zip structure |
+| 12 | 2026-12-24 | 202318010408 | Final review, sign-off and submission arrangements |
+
 ## Minute template
 
 ```markdown
